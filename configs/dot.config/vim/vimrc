@@ -63,7 +63,7 @@ nmap <c-p> :SensibleFiles<cr>
 let g:fzf_vim = {}
 
 function! SensibleFiles(qargs, bangzero)
-  if filereadable('.git')
+  if isdirectory('.git')
     call fzf#vim#gitfiles(a:qargs, fzf#vim#with_preview(a:qargs == "?" ? { "placeholder": "" } : {}), a:bangzero)
   else
     call fzf#vim#files(a:qargs, fzf#vim#with_preview(), a:bangzero)
