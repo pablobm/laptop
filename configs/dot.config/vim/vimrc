@@ -5,6 +5,9 @@ set expandtab
 set shiftwidth=2
 set autoindent
 set smartindent
+set list
+set showbreak=↪\
+set listchars=tab:→\ ,nbsp:␣,trail:•,extends:⟩,precedes:⟨
 
 " `directory` is a special global, controlling the location of swap files.
 silent !mkdir -p '/home/pablobm/.local/state/vim/swp'
