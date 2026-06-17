@@ -55,8 +55,17 @@ call plug#end()
 
 colorscheme dracula
 
-nmap <c-p> :GFiles<cr>
+command! -bang -nargs=? -complete=dir SensibleFiles call SensibleFiles(<q-args>, <bang>0)
+nmap <c-p> :SensibleFiles<cr>
 let g:fzf_vim = {}
+
+function! SensibleFiles(qargs, bangzero)
+  if filereadable('.git')
+    call fzf#vim#gitfiles(a:qargs, fzf#vim#with_preview(a:qargs == "?" ? { "placeholder": "" } : {}), a:bangzero)
+  else
+    call fzf#vim#files(a:qargs, fzf#vim#with_preview(), a:bangzero)
+  endif
+endfunction
 
 if executable('ag')
   let g:ackprg = 'ag --vimgrep'
