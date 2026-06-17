@@ -75,10 +75,10 @@ if executable('ag')
 endif
 cnoreabbrev Ag Ack
 
-nmap <silent> <leader>nt :TestNearest<CR>
-nmap <silent> <leader>nT :TestFile<CR>
+nmap <silent> <leader>nr :TestNearest<CR>
+nmap <silent> <leader>nf :TestFile<CR>
 nmap <silent> <leader>na :TestSuite<CR>
-nmap <silent> <leader>nl :TestLast<CR>
+nmap <silent> <leader>nn :TestLast<CR>
 nmap <silent> <leader>ng :TestVisit<CR>
 
 let test#strategy = "vimterminal"
