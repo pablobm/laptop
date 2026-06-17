@@ -71,16 +71,6 @@ sudo apt autoremove
 
 sudo usermod --append --group docker "$WHOAMI"
 
-# Debian's Neovim package is behind latest, more than I'd prefer.
-# Installing static binary instead
-NEOVIM_BIN="$HOME_BIN/nvim"
-NEOVIM_DOWNLOAD_URL="https://github.com/neovim/neovim/releases/download/stable/nvim-linux-x86_64.appimage"
-NEOVIM_FILE_NAME=$(basename "$NEOVIM_DOWNLOAD_URL")
-NEOVIM_APPIMAGE_PATH="$APPIMAGES_DIR/$NEOVIM_FILE_NAME"
-if [ ! -f "$NEOVIM_BIN" ]; then
-	curl -L "$NEOVIM_DOWNLOAD_URL" --location --output "$NEOVIM_APPIMAGE_PATH" && chmod u+x "$NEOVIM_APPIMAGE_PATH" && ln -s "$NEOVIM_APPIMAGE_PATH" "$NEOVIM_BIN"
-fi
-
 # Install Nerd Font with extra glyphs (https://www.nerdfonts.com)
 FONT_ZIP_NAME=FantasqueSansMono.zip
 FONTS_DIR="$HOME/.local/share/fonts/"

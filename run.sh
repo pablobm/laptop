@@ -86,7 +86,6 @@ load_platform_specific_module "packages"
 load_platform_specific_module "after-packages"
 
 link_config "dot.gitconfig" ".gitconfig"
-link_config "dot.config/nvim" ".config/nvim"
 link_config "dot.config/jj" ".config/jj"
 link_config "dot.config/fish" ".config/fish"
 link_config "dot.config/mise" ".config/mise"
