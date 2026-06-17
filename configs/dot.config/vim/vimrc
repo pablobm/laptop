@@ -83,3 +83,5 @@ nmap <silent> <leader>nn :TestLast<CR>
 nmap <silent> <leader>ng :TestVisit<CR>
 
 let test#strategy = "neoterm"
+
+nnoremap <silent> <expr> <leader>t g:NERDTree.IsOpen() ? "\:NERDTreeClose<CR>" : bufexists(expand('%')) ? "\:NERDTreeFind<CR>" : "\:NERDTree<CR>"
