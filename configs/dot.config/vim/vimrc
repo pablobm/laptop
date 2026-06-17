@@ -42,6 +42,7 @@ Plug 'tpope/vim-sensible'
 
 Plug 'dracula/vim', { 'as': 'dracula' }
 
+Plug 'kassio/neoterm'
 Plug 'junegunn/fzf', { 'do': { -> fzf#install() } }
 Plug 'junegunn/fzf.vim'
 Plug 'mileszs/ack.vim'
@@ -81,4 +82,4 @@ nmap <silent> <leader>na :TestSuite<CR>
 nmap <silent> <leader>nn :TestLast<CR>
 nmap <silent> <leader>ng :TestVisit<CR>
 
-let test#strategy = "vimterminal"
+let test#strategy = "neoterm"
