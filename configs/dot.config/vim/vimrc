@@ -1,6 +1,7 @@
 syntax enable
 set colorcolumn=80
 
+let mapleader = "\<Space>"
 set expandtab
 set shiftwidth=2
 set autoindent
